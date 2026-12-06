@@ -50,6 +50,7 @@ section h2{font-size:1.5rem;color:var(--navy);margin-bottom:6px}
 .skillrow b{flex:0 0 190px;color:var(--navy)}
 .tl{border-left:3px solid var(--teal);padding-left:20px}
 .tl .item{margin-bottom:26px;position:relative}
+.tl .intro{color:var(--mute);margin:2px 0 10px;font-size:.93rem}.tl .tags{margin:10px 0 0}.tl li{margin-bottom:4px}
 .tl .item:before{content:"";position:absolute;left:-28px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--navy);border:2px solid var(--teal)}
 .note{background:#fff8e6;border:1px solid #f0dca0;border-radius:8px;padding:10px 14px;font-size:.86rem;margin-top:12px}
 .cvs{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
@@ -104,7 +105,7 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
 
     <div class="card" data-t="game data">
       <h3>Tarsi's Quest</h3>
-      <div class="meta">Capstone &middot; Team GameRizz &middot; Best Capstone, 1st Term 2025</div>
+      <div class="meta">Capstone &middot; Team GameRizz &middot; Best Capstone, 1st Term 2025 &middot; Completed</div>
       <p>A PC 3D action-platformer on environmental awareness. A tarsier hero saves his polluted village, solves puzzles and battles pollution monsters. I worked as a game developer on the team, with a promotional website built alongside the game.</p>
       <ul>
         <li>Designed around 3 worlds (15 levels), 3 boss types, 6 enemy types and 2 NPCs</li>
@@ -112,7 +113,6 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
         <li>Single-player, keyboard and mouse, Unity / C#</li>
       </ul>
       <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Gameplay</span><span class="tag">Level design</span></div>
-      <div class="links"><a href="https://tarsisquest.com" target="_blank" rel="noopener">Project website &rarr;</a></div>
     </div>
 
     <div class="card" data-t="data game">
@@ -158,8 +158,8 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
 
     <div class="card" data-t="web it data">
       <h3>Booking and Admin Website for a Community Fitness Group</h3>
-      <div class="meta">In development &middot; Built with Claude AI assistance &middot; Private</div>
-      <p>A website for a weekly community workout group in Dubai that replaces spreadsheet sign-up lists and manual payment tracking. Not deployed yet, and screenshots and member data are withheld for privacy.</p>
+      <div class="meta">In development &middot; Built with Claude AI assistance &middot; Demo uses sample data</div>
+      <p>A website for a weekly community workout group in Dubai that replaces spreadsheet sign-up lists and manual payment tracking. The demo below uses placeholder names, photos and branding; the real group's details are not shown.</p>
       <ul>
         <li>Session sign-ups with slot limits and a late-cancellation cut-off</li>
         <li>Payment tracking: Ziina, bank transfer, cash and complimentary</li>
@@ -167,7 +167,8 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
         <li>Organised 41 sessions of attendance history from the group's spreadsheet</li>
       </ul>
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Admin tools</span></div>
-      <div class="note">Demo available on request once the group confirms.</div>
+      <div class="links"><a href="demos/community-fitness/index.html" target="_blank" rel="noopener">Try the demo (sample data) &rarr;</a></div>
+      <div class="note">Create a coach account in the demo to explore the admin area. Data stays in your browser.</div>
     </div>
 
     <div class="card" data-t="it">
@@ -216,12 +217,15 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
   <h2>Experience</h2>
   <p class="sub">Most recent first.</p>
   <div class="tl">
-    <div class="item"><h3>Operations Associate</h3><div class="meta">Dash Espresso, Quezon, Philippines &middot; Apr 2026 &ndash; Oct 2026</div>
-      <ul style="margin-left:18px"><li>Served customers as barista and server, handled cashier duties and daily transactions</li><li>Opened and closed the cafe at times; kept inventory and stock records accurate</li><li>Covered shifts reliably in a fast-paced environment</li></ul></div>
-    <div class="item"><h3>Game Developer Intern (UI/UX Developer)</h3><div class="meta">Taktyl Studios Inc., Manila, Philippines &middot; Apr 2025 &ndash; Apr 2026</div>
-      <ul style="margin-left:18px"><li>Unity UI / HUD implementation, API-driven leaderboard, playtesting and fixes in C#</li><li>Coordinated weekly alignment meetings with art, design and backend teams</li></ul></div>
-    <div class="item"><h3>Web Developer Intern</h3><div class="meta">RGRR WebMaker, Philippines &middot; Feb 2020 &ndash; Feb 2021</div>
-      <ul style="margin-left:18px"><li>Built responsive HTML / CSS pages from design mockups; tested and fixed UI issues</li></ul></div>
+    <div class="item"><h3>Operations Associate</h3><div class="meta">Dash Espresso, Quezon, Philippines &middot; Apr 2026 &ndash; Oct 2026</div><p class="intro">Front-of-house and daily operations in a fast-paced coffee shop, balancing friendly customer service with accurate records.</p>
+      <ul style="margin-left:18px"><li>Prepared and served coffee and drinks as a barista, and served customers at the counter and tables as a server</li><li>Handled cashier duties, processing orders and payments accurately and answering customer questions and requests</li><li>Opened and closed the cafe at times, following set procedures so service ran smoothly</li><li>Completed stock counts in about an hour and kept inventory records accurate, correcting discrepancies and supporting timely replenishment</li><li>Handled peak-hour service, managing multiple customers and tasks at once with a friendly, professional attitude</li><li>Covered shifts reliably, worked closely with the team and helped with basic software and equipment issues</li></ul>
+      <div class="tags"><span class="tag">Customer service</span><span class="tag">Cashier</span><span class="tag">Inventory records</span><span class="tag">Teamwork</span></div></div>
+    <div class="item"><h3>Game Developer Intern (UI/UX Developer)</h3><div class="meta">Taktyl Studios Inc., Manila, Philippines &middot; Apr 2025 &ndash; Apr 2026 &middot; Client work under NDA</div><p class="intro">A 12-month internship on a multiplayer game project, focused on building the user interface and connecting it to live data. Project details are under NDA, so they are not shown here.</p>
+      <ul style="margin-left:18px"><li>Designed and implemented UI/UX for about 10 screens (including forms), 5 confirmation pop-ups and the in-game HUD (play button, HP bar and other elements) in Unity from Art Department mockups</li><li>Built a leaderboard fed by real-time API data that shows the top 10 players and each user's own rank, working with the backend team</li><li>Used prefabs and polymorphism to build reusable components and consistent UI across scenes, cutting UI setup time by approximately 80% versus manual setup</li><li>Built responsive UI that displays consistently across multiple screen sizes</li><li>Playtested builds and resolved minor UI and navigation issues (about 5&ndash;10 at a time) as well as larger structure and design changes, using C# in Visual Studio</li><li>Coordinated weekly alignment meetings with art, design and backend teams, reporting progress and prioritising urgent tasks</li></ul>
+      <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">API integration</span><span class="tag">UI / UX</span><span class="tag">Teamwork</span></div></div>
+    <div class="item"><h3>Web Developer Intern</h3><div class="meta">RGRR WebMaker, Philippines &middot; Feb 2020 &ndash; Feb 2021</div><p class="intro">Front-end work on websites, turning design mockups into working, responsive pages.</p>
+      <ul style="margin-left:18px"><li>Built responsive front-end pages in HTML and CSS from design mockups</li><li>Identified and fixed UI/UX issues and debugged layout problems while improving site performance</li><li>Tested website functionality and checked that pages displayed consistently across browsers and devices</li><li>Worked from written requirements and delivered updates as requested</li></ul>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Debugging</span><span class="tag">Responsive design</span></div></div>
   </div>
 </div></section>
 
@@ -247,12 +251,12 @@ footer{background:var(--navy);color:#b9c6e0;text-align:center;padding:26px 0;fon
   <h2>Contact &amp; CVs</h2>
   <p class="sub">Pick the CV that matches the role. All are one page.</p>
   <div class="cvs">
-    <a href="cv/Martin_John_Cueto_CV_Game_Developer.pdf">Game Developer<span>Unity, C#, UI / HUD</span></a>
-    <a href="cv/Martin_John_Cueto_CV_IT.pdf">IT Support / Software<span>Networking, troubleshooting, dev</span></a>
-    <a href="cv/Martin_John_Cueto_CV_Data_Analyst.pdf">Junior Data Analyst<span>SQL, Python, Excel</span></a>
-    <a href="cv/Martin_John_Cueto_CV_Data_Entry.pdf">Data Entry<span>Records, accuracy, Office</span></a>
-    <a href="cv/Martin_John_Cueto_CV_Admin.pdf">Admin / Customer Support<span>Office, customers, records</span></a>
-    <a href="cv/Martin_John_Cueto_CV_Hospitality.pdf">Barista / Customer Service<span>Cafe and service roles</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_Game_Developer_B.pdf">Game Developer<span>Unity, C#, UI / HUD</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_IT_B.pdf">IT Support / Software<span>Networking, troubleshooting, dev</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_Data_Analyst_B.pdf">Junior Data Analyst<span>SQL, Python, Excel</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_Data_Entry_B.pdf">Data Entry<span>Records, accuracy, Office</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_Admin_B.pdf">Admin / Customer Support<span>Office, customers, records</span></a>
+    <a href="cv/design-b/Martin_John_Cueto_CV_Hospitality_B.pdf">Barista / Customer Service<span>Cafe and service roles</span></a>
   </div>
   <p style="margin-top:26px"><b>Email:</b> <a href="mailto:martinjohncueto@gmail.com">martinjohncueto@gmail.com</a><br>
   <b>Phone:</b> <a href="tel:+971558771430">+971 55 877 1430</a><br>
